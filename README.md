@@ -14,12 +14,12 @@ x install lazyjournal
 
 ## Code insight
 
-Total: **13,961** lines of code across **20** files in the top 5 languages.
+Total: **13,956** lines of code across **20** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,438 | 1,207 | 788 | 7 |
-| Yaml | 203 | 44 | 4 | 7 |
+| Go | 13,431 | 1,207 | 788 | 7 |
+| Yaml | 205 | 42 | 4 | 7 |
 | Makefile | 117 | 9 | 53 | 1 |
 | Sh | 93 | 2 | 18 | 3 |
 | Dockerfile | 55 | 4 | 15 | 2 |
@@ -32,47 +32,47 @@ Total: **13,961** lines of code across **20** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.8.7` (2026-11-05)
-- **Last commit**: 2026-11-30
+- **Latest**: `0.8.8` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,458 · **Forks**: 39 · **Open issues**: 48 · **Contributors**: 12
+- **Stars**: 1,459 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 47 · **Open issues**: 1 · **Commits**: 939
+- **Releases**: 25 · **Merged PRs**: 46 · **Open PRs**: 1 · **Closed issues**: 47 · **Open issues**: 1 · **Commits**: 944
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 12 | 0 | 1 | 1 | 60 |
-| last60d | 2026-10-01 | 1 | 19 | 0 | 4 | 1 | 92 |
-| 90d | 2026-09-01 | 1 | 20 | 0 | 4 | 1 | 93 |
-| last180d | 2026-06-03 | 1 | 22 | 0 | 8 | 1 | 95 |
-| 360d | 2025-12-05 | 5 | 41 | 0 | 20 | 1 | 340 |
-| last720d | 2024-12-10 | 20 | 46 | 0 | 46 | 1 | 859 |
+| 30d | 2026-11-01 | 2 | 11 | 1 | 1 | 1 | 65 |
+| last60d | 2026-10-02 | 2 | 19 | 1 | 2 | 1 | 97 |
+| 90d | 2026-09-02 | 2 | 20 | 1 | 4 | 1 | 98 |
+| last180d | 2026-06-04 | 2 | 22 | 1 | 8 | 1 | 100 |
+| 360d | 2025-12-06 | 6 | 41 | 1 | 20 | 1 | 345 |
+| last720d | 2024-12-11 | 20 | 46 | 1 | 46 | 1 | 857 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [lazyjournal-0.8.7-amd64.deb](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-amd64.deb) | 2.0 MiB | `other` |
-| [lazyjournal-0.8.7-arm64.deb](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-arm64.deb) | 1.8 MiB | `other` |
-| [lazyjournal-0.8.7-darwin-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-darwin-amd64) | 4.8 MiB | `native/darwin/x64` |
-| [lazyjournal-0.8.7-darwin-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-darwin-arm64) | 4.5 MiB | `native/darwin/arm64` |
-| [lazyjournal-0.8.7-freebsd-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-freebsd-amd64) | 4.8 MiB | `other` |
-| [lazyjournal-0.8.7-freebsd-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-freebsd-arm64) | 4.4 MiB | `other` |
-| [lazyjournal-0.8.7-linux-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-linux-amd64) | 4.8 MiB | `native/linux/x64` |
-| [lazyjournal-0.8.7-linux-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-linux-arm64) | 4.6 MiB | `native/linux/arm64` |
-| [lazyjournal-0.8.7-openbsd-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-openbsd-amd64) | 4.8 MiB | `other` |
-| [lazyjournal-0.8.7-openbsd-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-openbsd-arm64) | 4.4 MiB | `other` |
-| [lazyjournal-0.8.7-windows-amd64.exe](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-windows-amd64.exe) | 5.1 MiB | `native/win/x64` |
-| [lazyjournal-0.8.7-windows-arm64.exe](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7-windows-arm64.exe) | 4.7 MiB | `native/win/arm64` |
-| [lazyjournal-0.8.7.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7.tar.gz) | 3.1 MiB | `native/unknown` |
-| [lazyjournal-0.8.7.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.7/lazyjournal-0.8.7.tar.gz.asc) | 833 B | `other` |
+| [lazyjournal-0.8.8-amd64.deb](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-amd64.deb) | 2.0 MiB | `other` |
+| [lazyjournal-0.8.8-arm64.deb](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-arm64.deb) | 1.8 MiB | `other` |
+| [lazyjournal-0.8.8-darwin-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-darwin-amd64) | 4.9 MiB | `native/darwin/x64` |
+| [lazyjournal-0.8.8-darwin-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-darwin-arm64) | 4.6 MiB | `native/darwin/arm64` |
+| [lazyjournal-0.8.8-freebsd-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-freebsd-amd64) | 4.8 MiB | `other` |
+| [lazyjournal-0.8.8-freebsd-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-freebsd-arm64) | 4.5 MiB | `other` |
+| [lazyjournal-0.8.8-linux-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-linux-amd64) | 4.9 MiB | `native/linux/x64` |
+| [lazyjournal-0.8.8-linux-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-linux-arm64) | 4.6 MiB | `native/linux/arm64` |
+| [lazyjournal-0.8.8-openbsd-amd64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-openbsd-amd64) | 4.8 MiB | `other` |
+| [lazyjournal-0.8.8-openbsd-arm64](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-openbsd-arm64) | 4.5 MiB | `other` |
+| [lazyjournal-0.8.8-windows-amd64.exe](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-windows-amd64.exe) | 5.1 MiB | `native/win/x64` |
+| [lazyjournal-0.8.8-windows-arm64.exe](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-windows-arm64.exe) | 4.7 MiB | `native/win/arm64` |
+| [lazyjournal-0.8.8.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8.tar.gz) | 3.1 MiB | `native/unknown` |
+| [lazyjournal-0.8.8.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8.tar.gz.asc) | 833 B | `other` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:54:06Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:20:33Z._
