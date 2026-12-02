@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2126232,
       "digest": "sha256:9c2e5e1805994b231f6efb12927d20ace7b262aacecfd01896afc09f8c1f20fc",
-      "download_count": 3,
+      "download_count": 16,
       "created_at": "2026-12-01T14:48:09Z",
       "updated_at": "2026-12-01T14:48:10Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1920808,
       "digest": "sha256:8b83b40373e8dcee7de7a3e7cd2098aaf0720403c9f7c1fbacb63cd41ed70c23",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-01T14:48:08Z",
       "updated_at": "2026-12-01T14:48:09Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-arm64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5098368,
       "digest": "sha256:160e0d0242db315a457da3be25a565f1527d844412ab60c11ebe6dc0ee4acf27",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-01T14:48:07Z",
       "updated_at": "2026-12-01T14:48:08Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-darwin-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4774994,
       "digest": "sha256:6ca81102c373f375e6649e6b10148d45f8310b6dc61fe64019aa4994ba43b2d2",
-      "download_count": 3,
+      "download_count": 14,
       "created_at": "2026-12-01T14:48:07Z",
       "updated_at": "2026-12-01T14:48:08Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-darwin-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4997290,
       "digest": "sha256:b55a4249f0b3e094de8510fcb02777d1eba6c6c8f650d9bdd2dac6e0d235ab08",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-01T14:48:08Z",
       "updated_at": "2026-12-01T14:48:09Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-freebsd-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4718762,
       "digest": "sha256:a7f2ad0770f2261509abe7ddb3c3a9f8430abdb34b1488939410e909c53c8703",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-01T14:48:06Z",
       "updated_at": "2026-12-01T14:48:06Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-freebsd-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5095584,
       "digest": "sha256:1b369a6359089c824137f68a5c8e2ab0222bad4d06950a5789593b67571d0f26",
-      "download_count": 18,
+      "download_count": 240,
       "created_at": "2026-12-01T14:48:06Z",
       "updated_at": "2026-12-01T14:48:07Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-linux-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4784288,
       "digest": "sha256:09f4c1d64ecfed2aeaf45af90a8b276a858a517ef8cff46a008cc610157e35e7",
-      "download_count": 3,
+      "download_count": 13,
       "created_at": "2026-12-01T14:48:07Z",
       "updated_at": "2026-12-01T14:48:08Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-linux-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5017883,
       "digest": "sha256:a3a2f99436a1f22ae3f9054204a7fc7d4239caec2c6899cb29104c45e3ee9abf",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-01T14:48:07Z",
       "updated_at": "2026-12-01T14:48:08Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-openbsd-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4718875,
       "digest": "sha256:7f6b6ad048609c79e7b7c0de85bfd37a8453bbfed142853b90f13f991ab7edd8",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-01T14:48:08Z",
       "updated_at": "2026-12-01T14:48:09Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-openbsd-arm64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5370368,
       "digest": "sha256:8fa6057099df64c5549c7591238005f84f9653411adaba9ab4ae8f22e7501820",
-      "download_count": 3,
+      "download_count": 12,
       "created_at": "2026-12-01T14:48:06Z",
       "updated_at": "2026-12-01T14:48:07Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-windows-amd64.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 4932096,
       "digest": "sha256:285af650b7f2af122fd86404472a1d281d4f0a7ca7ff2d2e3f3655593240011f",
-      "download_count": 3,
+      "download_count": 8,
       "created_at": "2026-12-01T14:48:06Z",
       "updated_at": "2026-12-01T14:48:07Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-windows-arm64.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3258780,
       "digest": "sha256:1d416e0a96af47c90836ec53fd3aef0ae8dd42b38d2ba32cff699d7b6c246979",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-01T14:48:08Z",
       "updated_at": "2026-12-01T14:48:09Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:eb2e1e6bfe105d60eb408199f8e07c8da7b7ab1925f74c8d27dd890454733926",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-01T14:48:09Z",
       "updated_at": "2026-12-01T14:48:10Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8.tar.gz.asc"
@@ -543,5 +543,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/Lifailon/lazyjournal/tarball/0.8.8",
   "zipball_url": "https://api.github.com/repos/Lifailon/lazyjournal/zipball/0.8.8",
-  "body": "## What's Changed\r\n\r\n- #89 Fast mode stabilized. Manual loading of services, files, and containers is now asynchronous and serialized via `logLoadMutex`, while background refreshes use `tryLoadLogAsync` to skip starting a new load if one is already in progress.\r\n- #90 Stabilizing the execution of all remote commands via SSH. Added helper functions for POSIX escaping with single quotes and unified command construction for both local and remote execution.\r\n- #91 Optimization of log filtering and loading performance. Introduced a debounce delay between typing and applying a filter to prevent triggering a search on every single keystroke. Also optimized the regex filter and local file reading.\r\n- #92 Improved log coloring performance. Implemented lazy coloring, restricting built-in highlighting to the visible viewport - this speeds up large log scrolling and cuts rendering time to 1–5 ms on average. Removed the coloring duration metric from the log window title and dropped support for external coloring tools (`tailspin` and `bat`).\r\n- #94 Added a switch ignore case for all filtering modes. Case-insensitive matching is now supported across all filter modes, including command-line mode.\r\n- #95 Fix window color when switching filtering modes.\r\n- #96 Added exact search to command-line mode.\r\n- #97 The status bar at the bottom of the interface has been updated, and a hotkey has been added to switch the `journald` log filtering mode based on the system boot period.\r\n- #98 Add switch Kubernetes pods log mode.\r\n- #99 The list of logs from the file system has been updated:\r\n  - Replaced the `Users home` entry with a custom path (defaults to the current user's home directory).\r\n  - Improved performance when loading logs from file descriptors by resolving process names in a single pass.\r\n  - Updated the Windows logs list: replaced user-specific `AppData` paths with a custom path (defaults to the current user's home directory) and added system logs from `C:\\Windows\\Logs`.\r\n  - Sped up file-based log discovery using parallel directory traversal with a bounded worker pool.\r\n\r\n## New features\r\n\r\n### Hotkeys\r\n\r\n- `Ctrl+I` — toggle case-insensitive filtering (enable or disable).\r\n- `Ctrl+B` — cycle through `journald` boot filtering modes. Available modes include `all`, `current` (`0` - current boot only), `previous` (`-1` - previous boot only), or a custom boot offset value (e.g., `-2`).\r\n- `Ctrl+O` — switch Kubernetes pod log mode (`current` and `previous`).\r\n\r\n### Flags\r\n\r\n- `-y`, `--delay-filter` — set the filter debounce delay in milliseconds (range: `100–2000`, default: `500`).\r\n- `-i`, `--ignore-case-filter` — enable case-insensitive filtering in command-line mode.\r\n- `-e`, `--command-exact` — enable exact match search in command-line mode.\r\n\r\n### Configuration\r\n\r\n- `delayFilter` — filter input debounce delay in milliseconds (range: `100–2000`, default: `500`).\r\n- `ignoreCaseFilter` — toggle case-insensitive filtering by default (default: `false`).\r\n- `journalBootPeriod` — renamed from `journalBoot`.\r\n- `colorModeDisable` — boolean parameter replacing `colorMode` (default: `false`).\r\n- `switchIgnoreCaseFilter`, `switchSystemBootPeriod`, `switchKubePreviousPods` — new parameters for remapping the corresponding hotkeys."
+  "body": "## What's Changed\r\n\r\n- #89 Fast mode stabilized. Manual loading of services, files, and containers is now asynchronous and serialized via `logLoadMutex`, while background refreshes use `tryLoadLogAsync` to skip starting a new load if one is already in progress.\r\n- #90 Stabilizing the execution of all remote commands via SSH. Added helper functions for POSIX escaping with single quotes and unified command construction for both local and remote execution.\r\n- #91 Optimization of log filtering and loading performance. Introduced a debounce delay between typing and applying a filter to prevent triggering a search on every single keystroke. Also optimized the regex filter and local file reading.\r\n- #92 Improved log coloring performance. Implemented lazy coloring, restricting built-in highlighting to the visible viewport - this speeds up large log scrolling and cuts rendering time to 1–5 ms on average. Removed the coloring duration metric from the log window title and dropped support for external coloring tools (`tailspin` and `bat`).\r\n- #94 Added a switch ignore case for all filtering modes. Case-insensitive matching is now supported across all filter modes, including command-line mode.\r\n- #95 Fix window color when switching filtering modes.\r\n- #96 Added exact search to command-line mode.\r\n- #97 The status bar at the bottom of the interface has been updated, and a hotkey has been added to switch the `journald` log filtering mode based on the system boot period.\r\n- #98 Add switch Kubernetes pods log mode.\r\n- #99 The list of logs from the file system has been updated:\r\n  - Replaced the `Users home` entry with a custom path (defaults to the current user's home directory).\r\n  - Improved performance when loading logs from file descriptors by resolving process names in a single pass.\r\n  - Updated the Windows logs list: replaced user-specific `AppData` paths with a custom path (defaults to the current user's home directory) and added system logs from `C:\\Windows\\Logs`.\r\n  - Sped up file-based log discovery using parallel directory traversal with a bounded worker pool.\r\n\r\n## New features\r\n\r\n### Hotkeys\r\n\r\n- `Ctrl+I` — toggle case-insensitive filtering (enable or disable).\r\n- `Ctrl+B` — cycle through `journald` boot filtering modes. Available modes include `all`, `current` (`0` - current boot only), `previous` (`-1` - previous boot only), or a custom boot offset value (e.g., `-2`).\r\n- `Ctrl+O` — switch Kubernetes pod log mode (`current` and `previous`).\r\n\r\n### Flags\r\n\r\n- `-y`, `--delay-filter` — set the filter debounce delay in milliseconds (range: `100–2000`, default: `500`).\r\n- `-i`, `--ignore-case-filter` — enable case-insensitive filtering in command-line mode.\r\n- `-e`, `--command-exact` — enable exact match search in command-line mode.\r\n\r\n### Configuration\r\n\r\n- `delayFilter` — filter input debounce delay in milliseconds (range: `100–2000`, default: `500`).\r\n- `ignoreCaseFilter` — toggle case-insensitive filtering by default (default: `false`).\r\n- `journalBootPeriod` — renamed from `journalBoot`.\r\n- `colorModeDisable` — boolean parameter replacing `colorMode` (default: `false`).\r\n- `switchIgnoreCaseFilter`, `switchSystemBootPeriod`, `switchKubePreviousPods` — new parameters for remapping the corresponding hotkeys.",
+  "reactions": {
+    "url": "https://api.github.com/repos/Lifailon/lazyjournal/releases/464924936/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }

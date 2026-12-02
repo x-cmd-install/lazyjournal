@@ -1,0 +1,133 @@
+about:
+  description: "TUI for viewing logs from journald, auditd, file system, Docker and Podman containers, Compose stacks and Kubernetes pods with support for log highlighting and several filtering modes."
+  license: MIT
+  homepage: https://pkg.go.dev/github.com/Lifailon/lazyjournal
+  head: df99c00
+  archived: false
+  latestVersion: "0.8.8"
+  latestRelease: "0.8.8"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:26:51Z
+timeline:
+  created: 2024-11-12
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 
+popularity:
+  star: 1460
+  watcher: 8
+  fork: 40
+  release: 25
+  contributor: 12
+  pullRequest: 54
+  issue: 48
+language:
+  Go: 549091
+  Shell: 4752
+  Dockerfile: 2771
+  PowerShell: 2320
+totalBytes: 558934
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 2
+    mergedPR: 11
+    openPR: 2
+    closedIssue: 1
+    openIssue: 1
+    commit: 69
+  last60d:
+    since: 2026-10-03
+    release: 2
+    mergedPR: 19
+    openPR: 2
+    closedIssue: 2
+    openIssue: 1
+    commit: 101
+  last90d:
+    since: 2026-09-03
+    release: 2
+    mergedPR: 20
+    openPR: 2
+    closedIssue: 4
+    openIssue: 1
+    commit: 102
+  last180d:
+    since: 2026-06-05
+    release: 2
+    mergedPR: 22
+    openPR: 2
+    closedIssue: 8
+    openIssue: 1
+    commit: 104
+  last360d:
+    since: 2025-12-07
+    release: 6
+    mergedPR: 41
+    openPR: 2
+    closedIssue: 20
+    openIssue: 1
+    commit: 349
+  last720d:
+    since: 2024-12-12
+    release: 20
+    mergedPR: 46
+    openPR: 2
+    closedIssue: 46
+    openIssue: 1
+    commit: 859
+total:
+  release: 25
+  mergedPR: 46
+  openPR: 2
+  closedIssue: 47
+  openIssue: 1
+  commit: 948
+---
+path: /home/runner/.x-repo/github.com/Lifailon/lazyjournal
+collectedAt: 2026-12-02T22:26:53Z
+loc:
+  Go:
+    code: 13431
+    comments: 1207
+    blanks: 788
+    files: 7
+  Yaml:
+    code: 448
+    comments: 61
+    blanks: 53
+    files: 8
+  Sh:
+    code: 93
+    comments: 2
+    blanks: 18
+    files: 3
+  Dockerfile:
+    code: 55
+    comments: 4
+    blanks: 15
+    files: 2
+  PowerShell:
+    code: 42
+    comments: 0
+    blanks: 6
+    files: 1
+  Json:
+    code: 13
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 230
+    blanks: 111
+    files: 3
+total:
+  code: 14122
+  comments: 1512
+  blanks: 996
+  files: 25
+---
+
+---
