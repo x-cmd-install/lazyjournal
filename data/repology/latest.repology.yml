@@ -36,7 +36,7 @@
   visiblename: lazyjournal
   version: 0.8.7
   origversion: 0.8.7-1
-  status: newest
+  status: outdated
   summary: TUI for journalctl, file system logs, as well Docker and Podman containers for quick viewing and filtering with fuzzy find and regex support
   maintainers:
     - malteo@aur
@@ -46,8 +46,8 @@
   srcname: lazyjournal-bin
   binname: lazyjournal-bin
   visiblename: lazyjournal-bin
-  version: 0.8.7
-  origversion: 0.8.7-1
+  version: 0.8.8
+  origversion: 0.8.8-1
   status: newest
   summary: TUI for journalctl, file system logs, as well Docker and Podman containers for quick viewing and filtering with fuzzy find and regex support
   maintainers:
@@ -62,7 +62,7 @@
   visiblename: lazyjournal
   version: 0.8.7
   origversion: 0.8.7-1
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - fierroviejo@fierroviejo.com
@@ -76,7 +76,7 @@
   visiblename: lazyjournal
   version: 0.8.7
   origversion: 0.8.7-1
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - fierroviejo@fierroviejo.com
@@ -90,7 +90,7 @@
   visiblename: lazyjournal
   version: 0.8.7
   origversion: 0.8.7-1
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - fierroviejo@fierroviejo.com
@@ -99,7 +99,7 @@
 - repo: homebrew
   srcname: lazyjournal
   visiblename: lazyjournal
-  version: 0.8.7
+  version: 0.8.8
   origversion: null
   status: newest
   summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
@@ -118,7 +118,7 @@
   visiblename: lazyjournal
   version: 0.8.7
   origversion: 0.8.7-1
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - fierroviejo@fierroviejo.com
@@ -157,12 +157,23 @@
     - hi@pluie.me
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: lazyjournal
+  visiblename: lazyjournal
+  version: 0.8.7
+  origversion: null
+  status: outdated
+  summary: TUI for journalctl, file system logs, as well as Docker and Podman containers
+  maintainers:
+    - hi@pluie.me
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: lazyjournal
   visiblename: lazyjournal
   version: 0.8.7
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI for journalctl, file system logs, as well as Docker and Podman containers
   maintainers:
     - hi@pluie.me
@@ -176,7 +187,7 @@
   visiblename: lazyjournal
   version: 0.8.7
   origversion: 0.8.7-1
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - fierroviejo@fierroviejo.com
@@ -220,8 +231,8 @@
   binnames:
     - lazyjournal
   visiblename: lazyjournal
-  version: 0.8.6
-  origversion: 0.8.6-1
+  version: 0.8.7
+  origversion: 0.8.7-1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
