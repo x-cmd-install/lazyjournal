@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2126232,
       "digest": "sha256:9c2e5e1805994b231f6efb12927d20ace7b262aacecfd01896afc09f8c1f20fc",
-      "download_count": 26,
+      "download_count": 34,
       "created_at": "2026-12-01T14:48:09Z",
       "updated_at": "2026-12-01T14:48:10Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4774994,
       "digest": "sha256:6ca81102c373f375e6649e6b10148d45f8310b6dc61fe64019aa4994ba43b2d2",
-      "download_count": 25,
+      "download_count": 28,
       "created_at": "2026-12-01T14:48:07Z",
       "updated_at": "2026-12-01T14:48:08Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-darwin-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5095584,
       "digest": "sha256:1b369a6359089c824137f68a5c8e2ab0222bad4d06950a5789593b67571d0f26",
-      "download_count": 516,
+      "download_count": 588,
       "created_at": "2026-12-01T14:48:06Z",
       "updated_at": "2026-12-01T14:48:07Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8-linux-amd64"
