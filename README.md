@@ -14,13 +14,13 @@ x install lazyjournal
 
 ## Code insight
 
-Total: **15,113** lines of code across **22** files in the top 5 languages.
+Total: **16,060** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,639 | 1,212 | 800 | 7 |
-| Json | 825 | 0 | 0 | 2 |
-| Yaml | 459 | 56 | 56 | 8 |
+| Go | 14,542 | 1,267 | 857 | 11 |
+| Json | 831 | 0 | 0 | 2 |
+| Yaml | 497 | 56 | 62 | 8 |
 | Sh | 93 | 2 | 18 | 3 |
 | Dockerfile | 55 | 4 | 15 | 2 |
 
@@ -33,27 +33,27 @@ Total: **15,113** lines of code across **22** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.8.8` (2026-12-01)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-09
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,463 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 13
+- **Stars**: 1,464 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 960
+- **Releases**: 25 · **Merged PRs**: 50 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 975
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 14 | 0 | 1 | 0 | 59 |
-| last60d | 2026-10-09 | 2 | 21 | 0 | 2 | 0 | 109 |
-| 90d | 2026-09-09 | 2 | 23 | 0 | 5 | 0 | 110 |
-| last180d | 2026-06-11 | 2 | 25 | 0 | 9 | 0 | 113 |
-| 360d | 2025-12-13 | 6 | 44 | 0 | 21 | 0 | 351 |
-| last720d | 2024-12-18 | 20 | 48 | 0 | 46 | 0 | 866 |
+| 30d | 2026-11-09 | 1 | 13 | 0 | 1 | 0 | 73 |
+| last60d | 2026-10-10 | 2 | 22 | 0 | 2 | 0 | 123 |
+| 90d | 2026-09-10 | 2 | 24 | 0 | 5 | 0 | 124 |
+| last180d | 2026-06-12 | 2 | 26 | 0 | 9 | 0 | 127 |
+| 360d | 2025-12-14 | 6 | 45 | 0 | 21 | 0 | 365 |
+| last720d | 2024-12-19 | 20 | 49 | 0 | 45 | 0 | 881 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:33:02Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:57:45Z._
