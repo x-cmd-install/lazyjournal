@@ -38,22 +38,22 @@ Total: **16,133** lines of code across **27** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,464 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 13
+- **Stars**: 1,465 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 50 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 980
+- **Releases**: 25 · **Merged PRs**: 50 · **Open PRs**: 1 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 9 | 0 | 1 | 0 | 78 |
-| last60d | 2026-10-12 | 2 | 22 | 0 | 2 | 0 | 128 |
-| 90d | 2026-09-12 | 2 | 23 | 0 | 5 | 0 | 129 |
-| last180d | 2026-06-14 | 2 | 26 | 0 | 9 | 0 | 132 |
-| 360d | 2025-12-16 | 6 | 45 | 0 | 21 | 0 | 370 |
-| last720d | 2024-12-21 | 20 | 49 | 0 | 44 | 0 | 883 |
+| 30d | 2026-11-12 | 1 | 7 | 1 | 1 | 0 | 78 |
+| last60d | 2026-10-13 | 2 | 22 | 1 | 2 | 0 | 128 |
+| 90d | 2026-09-13 | 2 | 23 | 1 | 5 | 0 | 129 |
+| last180d | 2026-06-15 | 2 | 26 | 1 | 9 | 0 | 132 |
+| 360d | 2025-12-17 | 6 | 45 | 1 | 21 | 0 | 370 |
+| last720d | 2024-12-22 | 20 | 49 | 1 | 44 | 0 | 882 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:57:42Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:57:26Z._
