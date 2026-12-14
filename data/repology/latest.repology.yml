@@ -171,9 +171,9 @@
 - repo: nix_unstable
   srcname: lazyjournal
   visiblename: lazyjournal
-  version: 0.8.7
+  version: 0.8.8
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI for journalctl, file system logs, as well as Docker and Podman containers
   maintainers:
     - hi@pluie.me
