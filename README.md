@@ -14,13 +14,13 @@ x install lazyjournal
 
 ## Code insight
 
-Total: **16,133** lines of code across **27** files in the top 5 languages.
+Total: **16,725** lines of code across **27** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,592 | 1,288 | 860 | 11 |
+| Go | 15,152 | 1,241 | 811 | 11 |
 | Json | 831 | 0 | 0 | 2 |
-| Yaml | 497 | 56 | 62 | 8 |
+| Yaml | 529 | 55 | 68 | 8 |
 | Sh | 116 | 2 | 20 | 4 |
 | Dockerfile | 55 | 4 | 15 | 2 |
 
@@ -33,27 +33,27 @@ Total: **16,133** lines of code across **27** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.8.8` (2026-12-01)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,465 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 13
+- **Stars**: 1,464 · **Forks**: 40 · **Open issues**: 48 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 50 · **Open PRs**: 1 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 980
+- **Releases**: 25 · **Merged PRs**: 51 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 988
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 7 | 1 | 1 | 0 | 62 |
-| last60d | 2026-10-14 | 2 | 22 | 1 | 2 | 0 | 128 |
-| 90d | 2026-09-14 | 2 | 23 | 1 | 5 | 0 | 129 |
-| last180d | 2026-06-16 | 2 | 26 | 1 | 9 | 0 | 132 |
-| 360d | 2025-12-18 | 6 | 45 | 1 | 21 | 0 | 360 |
-| last720d | 2024-12-23 | 20 | 49 | 1 | 44 | 0 | 881 |
+| 30d | 2026-11-14 | 1 | 8 | 0 | 1 | 0 | 69 |
+| last60d | 2026-10-15 | 2 | 23 | 0 | 2 | 0 | 135 |
+| 90d | 2026-09-15 | 2 | 24 | 0 | 5 | 0 | 136 |
+| last180d | 2026-06-17 | 2 | 27 | 0 | 9 | 0 | 139 |
+| 360d | 2025-12-19 | 6 | 46 | 0 | 21 | 0 | 367 |
+| last720d | 2024-12-24 | 20 | 50 | 0 | 44 | 0 | 889 |
 
 ## Release assets
 
@@ -74,6 +74,17 @@ Total: **16,133** lines of code across **27** files in the top 5 languages.
 | [lazyjournal-0.8.8.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8.tar.gz) | 3.1 MiB | `native/unknown` |
 | [lazyjournal-0.8.8.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.8/lazyjournal-0.8.8.tar.gz.asc) | 833 B | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/lazyjournal). **3** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.8.7` | ⚠️ outdated |
+| Debian 14 | `0.8.7` | ⚠️ outdated |
+| Homebrew | `0.8.8` | ✅ latest |
+| Nix unstable | `0.8.8` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazyjournal` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +94,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:39:22Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:34:16Z._
