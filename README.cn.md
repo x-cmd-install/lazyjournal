@@ -42,18 +42,18 @@ x install lazyjournal
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 52 · **开放 PR**: 1 · **已关闭 issue**: 48 · **开放 issue**: 1 · **提交数**: 1000
+- **发布数**: 26 · **已合并 PR**: 52 · **开放 PR**: 1 · **已关闭 issue**: 48 · **开放 issue**: 1 · **提交数**: 1001
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 8 | 1 | 1 | 1 | 80 |
-| last60d | 2026-10-17 | 3 | 24 | 1 | 2 | 1 | 146 |
-| 90d | 2026-09-17 | 3 | 25 | 1 | 5 | 1 | 147 |
-| last180d | 2026-06-19 | 3 | 28 | 1 | 9 | 1 | 150 |
-| 360d | 2025-12-21 | 7 | 47 | 1 | 21 | 1 | 378 |
-| last720d | 2024-12-26 | 21 | 51 | 1 | 43 | 1 | 890 |
+| 30d | 2026-11-17 | 2 | 8 | 1 | 1 | 1 | 81 |
+| last60d | 2026-10-18 | 3 | 24 | 1 | 2 | 1 | 147 |
+| 90d | 2026-09-18 | 3 | 25 | 1 | 5 | 1 | 148 |
+| last180d | 2026-06-20 | 3 | 28 | 1 | 9 | 1 | 151 |
+| 360d | 2025-12-22 | 7 | 47 | 1 | 21 | 1 | 379 |
+| last720d | 2024-12-27 | 20 | 51 | 1 | 43 | 1 | 888 |
 
 ## Release 资产
 
@@ -77,6 +77,17 @@ x install lazyjournal
 | [lazyjournal-0.8.9.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz) | 2.2 MiB | `native/unknown` |
 | [lazyjournal-0.8.9.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz.asc) | 833 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lazyjournal) 上共有 **19** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**16** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.8.7` | ⚠️ outdated |
+| Debian 14 | `0.8.7` | ⚠️ outdated |
+| Homebrew | `0.8.9` | ✅ latest |
+| Nix unstable | `0.8.8` | ⚠️ outdated |
+
 ## 改进这些数据
 
 lazyjournal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazyjournal` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +97,4 @@ lazyjournal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T12:46:38Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T09:04:14Z._
