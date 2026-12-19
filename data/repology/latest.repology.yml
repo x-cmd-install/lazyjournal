@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: lazyjournal
+  visiblename: lazyjournal
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
 - repo: alt_p11
   srcname: lazyjournal
   binnames:
@@ -34,9 +41,9 @@
   srcname: lazyjournal
   binname: lazyjournal
   visiblename: lazyjournal
-  version: 0.8.7
-  origversion: 0.8.7-1
-  status: outdated
+  version: 0.8.9
+  origversion: 0.8.9-1
+  status: newest
   summary: TUI for journalctl, file system logs, as well Docker and Podman containers for quick viewing and filtering with fuzzy find and regex support
   maintainers:
     - malteo@aur
@@ -102,13 +109,6 @@
   version: 0.8.9
   origversion: null
   status: newest
-  summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
-- repo: homebrew
-  srcname: lazyjournal
-  visiblename: lazyjournal
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
 - repo: kali_rolling
   subrepo: main
