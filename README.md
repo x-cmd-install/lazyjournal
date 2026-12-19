@@ -38,7 +38,7 @@ Total: **16,861** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,465 · **Forks**: 40 · **Open issues**: 49 · **Contributors**: 13
+- **Stars**: 1,469 · **Forks**: 40 · **Open issues**: 49 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **16,861** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 7 | 1 | 1 | 1 | 88 |
-| last60d | 2026-10-19 | 3 | 24 | 1 | 2 | 1 | 154 |
-| 90d | 2026-09-19 | 3 | 25 | 1 | 5 | 1 | 155 |
-| last180d | 2026-06-21 | 3 | 28 | 1 | 9 | 1 | 158 |
-| 360d | 2025-12-23 | 7 | 47 | 1 | 21 | 1 | 386 |
-| last720d | 2024-12-28 | 20 | 51 | 1 | 43 | 1 | 891 |
+| 30d | 2026-11-19 | 2 | 7 | 1 | 1 | 1 | 88 |
+| last60d | 2026-10-20 | 3 | 24 | 1 | 2 | 1 | 154 |
+| 90d | 2026-09-20 | 3 | 25 | 1 | 5 | 1 | 155 |
+| last180d | 2026-06-22 | 3 | 28 | 1 | 9 | 1 | 158 |
+| 360d | 2025-12-24 | 7 | 47 | 1 | 21 | 1 | 386 |
+| last720d | 2024-12-29 | 20 | 51 | 1 | 43 | 1 | 889 |
 
 ## Release assets
 
@@ -77,6 +77,17 @@ Total: **16,861** lines of code across **30** files in the top 5 languages.
 | [lazyjournal-0.8.9.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz) | 2.2 MiB | `native/unknown` |
 | [lazyjournal-0.8.9.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz.asc) | 833 B | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/lazyjournal). **3** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.8.7` | ⚠️ outdated |
+| Debian 14 | `0.8.7` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.8.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazyjournal` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +97,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:42:15Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:32:46Z._
