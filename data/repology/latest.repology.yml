@@ -1,10 +1,17 @@
-- repo: homebrew
+- repo: raspbian_testing
+  subrepo: main
   srcname: lazyjournal
+  binnames:
+    - lazyjournal
   visiblename: lazyjournal
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
+  version: 0.8.7
+  origversion: 0.8.7-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - fierroviejo@fierroviejo.com
+  categories:
+    - admin
 - repo: alt_p11
   srcname: lazyjournal
   binnames:
@@ -27,9 +34,9 @@
     - lazyjournal
     - lazyjournal-debuginfo
   visiblename: lazyjournal
-  version: 0.8.6
-  origversion: 0.8.6-alt3
-  status: outdated
+  version: 0.8.9
+  origversion: 0.8.9-alt1
+  status: newest
   summary: Terminal user interface for journalctl
   maintainers:
     - zerospirit@altlinux.org
@@ -110,6 +117,13 @@
   origversion: null
   status: newest
   summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
+- repo: homebrew
+  srcname: lazyjournal
+  visiblename: lazyjournal
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
 - repo: kali_rolling
   subrepo: main
   srcname: lazyjournal
@@ -179,20 +193,6 @@
     - hi@pluie.me
   licenses:
     - MIT
-- repo: raspbian_testing
-  subrepo: main
-  srcname: lazyjournal
-  binnames:
-    - lazyjournal
-  visiblename: lazyjournal
-  version: 0.8.7
-  origversion: 0.8.7-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - fierroviejo@fierroviejo.com
-  categories:
-    - admin
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: lazyjournal
