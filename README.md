@@ -48,12 +48,12 @@ Total: **16,861** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 7 | 1 | 1 | 1 | 88 |
-| last60d | 2026-10-21 | 3 | 24 | 1 | 2 | 1 | 154 |
-| 90d | 2026-09-21 | 3 | 25 | 1 | 5 | 1 | 155 |
-| last180d | 2026-06-23 | 3 | 28 | 1 | 9 | 1 | 158 |
-| 360d | 2025-12-25 | 7 | 47 | 1 | 21 | 1 | 386 |
-| last720d | 2024-12-30 | 20 | 51 | 1 | 43 | 1 | 888 |
+| 30d | 2026-11-21 | 2 | 7 | 1 | 1 | 1 | 67 |
+| last60d | 2026-10-22 | 3 | 24 | 1 | 2 | 1 | 140 |
+| 90d | 2026-09-22 | 3 | 25 | 1 | 5 | 1 | 155 |
+| last180d | 2026-06-24 | 3 | 28 | 1 | 9 | 1 | 158 |
+| 360d | 2025-12-26 | 6 | 47 | 1 | 21 | 1 | 379 |
+| last720d | 2024-12-31 | 20 | 51 | 1 | 41 | 1 | 886 |
 
 ## Release assets
 
@@ -77,6 +77,17 @@ Total: **16,861** lines of code across **30** files in the top 5 languages.
 | [lazyjournal-0.8.9.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz) | 2.2 MiB | `native/unknown` |
 | [lazyjournal-0.8.9.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz.asc) | 833 B | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/lazyjournal). **4** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.8.7` | ⚠️ outdated |
+| Debian 14 | `0.8.7` | ⚠️ outdated |
+| Homebrew | `0.8.9` | ✅ latest |
+| Nix unstable | `0.8.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazyjournal` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +97,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:22:58Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:00Z._

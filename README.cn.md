@@ -48,12 +48,12 @@ x install lazyjournal
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 7 | 1 | 1 | 1 | 88 |
-| last60d | 2026-10-21 | 3 | 24 | 1 | 2 | 1 | 154 |
-| 90d | 2026-09-21 | 3 | 25 | 1 | 5 | 1 | 155 |
-| last180d | 2026-06-23 | 3 | 28 | 1 | 9 | 1 | 158 |
-| 360d | 2025-12-25 | 7 | 47 | 1 | 21 | 1 | 386 |
-| last720d | 2024-12-30 | 20 | 51 | 1 | 43 | 1 | 888 |
+| 30d | 2026-11-21 | 2 | 7 | 1 | 1 | 1 | 67 |
+| last60d | 2026-10-22 | 3 | 24 | 1 | 2 | 1 | 140 |
+| 90d | 2026-09-22 | 3 | 25 | 1 | 5 | 1 | 155 |
+| last180d | 2026-06-24 | 3 | 28 | 1 | 9 | 1 | 158 |
+| 360d | 2025-12-26 | 6 | 47 | 1 | 21 | 1 | 379 |
+| last720d | 2024-12-31 | 20 | 51 | 1 | 41 | 1 | 886 |
 
 ## Release 资产
 
@@ -77,6 +77,17 @@ x install lazyjournal
 | [lazyjournal-0.8.9.tar.gz](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz) | 2.2 MiB | `native/unknown` |
 | [lazyjournal-0.8.9.tar.gz.asc](https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz.asc) | 833 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lazyjournal) 上共有 **19** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.8.7` | ⚠️ outdated |
+| Debian 14 | `0.8.7` | ⚠️ outdated |
+| Homebrew | `0.8.9` | ✅ latest |
+| Nix unstable | `0.8.8` | ⚠️ outdated |
+
 ## 改进这些数据
 
 lazyjournal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazyjournal` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +97,4 @@ lazyjournal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:22:58Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:58:00Z._
