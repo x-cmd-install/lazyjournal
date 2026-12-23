@@ -14,11 +14,11 @@ x install lazyjournal
 
 ## Code insight
 
-Total: **16,861** lines of code across **30** files in the top 5 languages.
+Total: **17,069** lines of code across **30** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 15,168 | 1,241 | 811 | 11 |
+| Go | 15,376 | 1,238 | 823 | 11 |
 | Json | 831 | 0 | 0 | 2 |
 | Yaml | 529 | 55 | 68 | 8 |
 | Sh | 206 | 4 | 36 | 7 |
@@ -33,27 +33,27 @@ Total: **16,861** lines of code across **30** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.8.9` (2026-12-15)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 1,471 · **Forks**: 40 · **Open issues**: 49 · **Contributors**: 13
+- **Stars**: 1,472 · **Forks**: 40 · **Open issues**: 49 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 52 · **Open PRs**: 2 · **Closed issues**: 48 · **Open issues**: 1 · **Commits**: 1010
+- **Releases**: 26 · **Merged PRs**: 54 · **Open PRs**: 0 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 1023
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 7 | 2 | 1 | 1 | 69 |
-| last60d | 2026-10-23 | 3 | 23 | 2 | 2 | 1 | 142 |
-| 90d | 2026-09-23 | 3 | 25 | 2 | 5 | 1 | 157 |
-| last180d | 2026-06-25 | 3 | 28 | 2 | 9 | 1 | 160 |
-| 360d | 2025-12-27 | 6 | 47 | 2 | 21 | 1 | 381 |
-| last720d | 2025-01-01 | 20 | 51 | 2 | 41 | 1 | 887 |
+| 30d | 2026-11-23 | 2 | 8 | 0 | 2 | 0 | 77 |
+| last60d | 2026-10-24 | 3 | 25 | 0 | 3 | 0 | 150 |
+| 90d | 2026-09-24 | 3 | 27 | 0 | 6 | 0 | 165 |
+| last180d | 2026-06-26 | 3 | 30 | 0 | 10 | 0 | 168 |
+| 360d | 2025-12-28 | 6 | 49 | 0 | 22 | 0 | 389 |
+| last720d | 2025-01-02 | 20 | 53 | 0 | 42 | 0 | 900 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:55:56Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:29:09Z._
