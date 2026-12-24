@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3670118,
       "digest": "sha256:1d44656cd27bf8cfa72b90d73eb6087f6c666967b4f59d70e951856c68f1b5c6",
-      "download_count": 58,
+      "download_count": 61,
       "created_at": "2026-12-15T09:02:36Z",
       "updated_at": "2026-12-15T09:02:37Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3313530,
       "digest": "sha256:3c6dc3307458b72c0cc11a6fdba80151983bf0e9093af4f8e7e3f3632b3dac82",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-15T09:02:36Z",
       "updated_at": "2026-12-15T09:02:36Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-arm64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1449,
       "digest": "sha256:2e3e77bfd3dbc2b67684abedfe237812dc511a5405922139ba6fcd2c0af10bc4",
-      "download_count": 18,
+      "download_count": 23,
       "created_at": "2026-12-15T09:02:36Z",
       "updated_at": "2026-12-15T09:02:36Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8937696,
       "digest": "sha256:f4a255b7cf362e0fd796d6840df9c741afba18a076da9f324ca97b055eafdbe7",
-      "download_count": 33,
+      "download_count": 35,
       "created_at": "2026-12-15T09:02:33Z",
       "updated_at": "2026-12-15T09:02:34Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-darwin-amd64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8293010,
       "digest": "sha256:b842f19f15e50f350dbabe4b5ea318f99af75e33368c7c7326f61461b267f0c4",
-      "download_count": 66,
+      "download_count": 72,
       "created_at": "2026-12-15T09:02:33Z",
       "updated_at": "2026-12-15T09:02:34Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-darwin-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8769696,
       "digest": "sha256:725e5d882a5d54b073b621e9e5433ce453a5275c96585cc0e30225a0c4271386",
-      "download_count": 1161,
+      "download_count": 1296,
       "created_at": "2026-12-15T09:02:32Z",
       "updated_at": "2026-12-15T09:02:32Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8126624,
       "digest": "sha256:e25503d723dd24a2531a889139cdb01ec2986e7b83bdf83b127a2762db47396a",
-      "download_count": 52,
+      "download_count": 55,
       "created_at": "2026-12-15T09:02:34Z",
       "updated_at": "2026-12-15T09:02:35Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-linux-arm64"
