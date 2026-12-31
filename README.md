@@ -38,7 +38,7 @@ Total: **17,522** lines of code across **35** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,473 · **Forks**: 40 · **Open issues**: 49 · **Contributors**: 13
+- **Stars**: 1,472 · **Forks**: 40 · **Open issues**: 49 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **17,522** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 9 | 0 | 1 | 0 | 65 |
-| last60d | 2026-10-31 | 3 | 21 | 0 | 3 | 0 | 145 |
-| 90d | 2026-10-01 | 3 | 28 | 0 | 6 | 0 | 173 |
-| last180d | 2026-07-03 | 3 | 31 | 0 | 10 | 0 | 176 |
-| 360d | 2026-01-04 | 6 | 50 | 0 | 22 | 0 | 397 |
-| last720d | 2025-01-09 | 20 | 54 | 0 | 42 | 0 | 897 |
+| 30d | 2026-12-01 | 2 | 7 | 0 | 1 | 0 | 65 |
+| last60d | 2026-11-01 | 3 | 20 | 0 | 3 | 0 | 145 |
+| 90d | 2026-10-02 | 3 | 28 | 0 | 4 | 0 | 173 |
+| last180d | 2026-07-04 | 3 | 31 | 0 | 10 | 0 | 176 |
+| 360d | 2026-01-05 | 6 | 50 | 0 | 22 | 0 | 397 |
+| last720d | 2025-01-10 | 20 | 54 | 0 | 42 | 0 | 895 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lazyjournal lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:54:30Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:56:29Z._
