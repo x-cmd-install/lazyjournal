@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3670118,
       "digest": "sha256:1d44656cd27bf8cfa72b90d73eb6087f6c666967b4f59d70e951856c68f1b5c6",
-      "download_count": 89,
+      "download_count": 92,
       "created_at": "2026-12-15T09:02:36Z",
       "updated_at": "2026-12-15T09:02:37Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-amd64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1449,
       "digest": "sha256:2e3e77bfd3dbc2b67684abedfe237812dc511a5405922139ba6fcd2c0af10bc4",
-      "download_count": 42,
+      "download_count": 47,
       "created_at": "2026-12-15T09:02:36Z",
       "updated_at": "2026-12-15T09:02:36Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8937696,
       "digest": "sha256:f4a255b7cf362e0fd796d6840df9c741afba18a076da9f324ca97b055eafdbe7",
-      "download_count": 56,
+      "download_count": 59,
       "created_at": "2026-12-15T09:02:33Z",
       "updated_at": "2026-12-15T09:02:34Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-darwin-amd64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8293010,
       "digest": "sha256:b842f19f15e50f350dbabe4b5ea318f99af75e33368c7c7326f61461b267f0c4",
-      "download_count": 110,
+      "download_count": 115,
       "created_at": "2026-12-15T09:02:33Z",
       "updated_at": "2026-12-15T09:02:34Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-darwin-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8769696,
       "digest": "sha256:725e5d882a5d54b073b621e9e5433ce453a5275c96585cc0e30225a0c4271386",
-      "download_count": 2239,
+      "download_count": 2345,
       "created_at": "2026-12-15T09:02:32Z",
       "updated_at": "2026-12-15T09:02:32Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8126624,
       "digest": "sha256:e25503d723dd24a2531a889139cdb01ec2986e7b83bdf83b127a2762db47396a",
-      "download_count": 85,
+      "download_count": 93,
       "created_at": "2026-12-15T09:02:34Z",
       "updated_at": "2026-12-15T09:02:35Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 9218560,
       "digest": "sha256:18906caab3e224be986206f8a486a562d49633ea354f4d7d1607db446744770b",
-      "download_count": 34,
+      "download_count": 37,
       "created_at": "2026-12-15T09:02:32Z",
       "updated_at": "2026-12-15T09:02:33Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9-windows-amd64.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2331081,
       "digest": "sha256:5767839e222812987a91d5c19428fe9c30fac844cce86c9d54ccf3e4292df5a8",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-15T09:02:35Z",
       "updated_at": "2026-12-15T09:02:35Z",
       "browser_download_url": "https://github.com/Lifailon/lazyjournal/releases/download/0.8.9/lazyjournal-0.8.9.tar.gz"
@@ -654,8 +654,8 @@
   "body": "**Full Changelog**: https://github.com/Lifailon/lazyjournal/compare/0.8.8...0.8.9\r\n\r\n## What's Changed\r\n\r\n- #101 Added support styling attributes list for the title of the selected window.\r\n\r\nAvailable attributes: `bold`, `underline`, `reverse`, `italic`, `dim`, `blink`, `strikethrough`.\r\n\r\nExample:\r\n\r\n```yaml\r\ninterface:\r\n  selectedTitleColor: [green, bold]\r\n```\r\n\r\n- #103 Added a [configuration schema](https://raw.githubusercontent.com/Lifailon/lazyjournal/refs/heads/main/config.schema.json) with descriptions for all parameters and dropdown options for available values.\r\n- #104 Migrate to native **wevtapi** for fetching and reading Windows Events:\r\n  - Native access to Windows Events. The log list and the events themselves are now read directly through the built-in Windows library — `wevtapi.dl` instead of PowerShell (previously used to retrieve the log list) and `wevtutil` (used to read events). For systems other than Windows, a stub is used.\r\n  - Batched event reading. Events are read in batches of 128 and rendered from `XML`, which reduces overhead for large logs. The latest `N` events are displayed in chronological order without putting unnecessary load on the interface.\r\n  - Localized messages. For each event, localized level names and a message in the system language are provided, instead of forcibly using English.\r\n  - Level filtering. journald priorities are automatically mapped to an appropriate range of Windows levels and applied directly in the `XPath` query at read time, instead of filtering by a single level (for example, `warning` includes Warning, Error, and Critical, while `debug`/`all` show all levels from Verbose to Critical). Switching is done with the `Ctrl+P` hotkey, and the interface displays native system names for levels (priorities).\r\n  - Date filtering. The start-of-period filter (`since`) is applied directly in the `XPath` query on the Windows side, which speeds up loading large logs. The end-of-period filter (`until`) is not supported for Windows Events and is ignored, while changing the date immediately reloads the log. The implicit 30-day filter has been removed: without a date, the latest `N` events are shown within the limit of displayed events.\r\n  - Performance. Loading the log list became about 4–5 times faster compared to PowerShell (≈1.0 s vs. ≈0.22–0.31 s), and event reading became 3–6 times faster compared to `wevtutil`. For the Security channel, 10,000 events are read in ≈6.0 s vs. ≈1.95 s, and 275,000 events in ≈16.0 s vs. ≈2.5 s. The numbers depend on the cache and the specific channel.\r\n- #105 Added wrapper for `exec.Command` with logging. Unified local and remote command execution for improved stability, and enhanced logging of executed commands for subsequent terminal debugging.\r\n- Help now displays up-to-date hotkeys pulled from the configuration, with a fallback to defaults.\r\n- Added GitHub release version check in the Help window.\r\n- Added an `rpm` package and a checksums file (generated with GoReleaser) to the release. Installing via `deb` or `rpm` now places a default configuration file at `/etc/lazyjournal/config.yml`, with safeguards in place to prevent overwriting user configurations during upgrades.\r\n- Updated the script for pre-configuring the [Killercoda](https://killercoda.com/lazyjournal/scenario/playground) playground environment.\r\n\r\n## New Contributors\r\n\r\n* @rvyyv-n made their first contribution in https://github.com/Lifailon/lazyjournal/pull/101",
   "reactions": {
     "url": "https://api.github.com/repos/Lifailon/lazyjournal/releases/482925607/reactions",
-    "total_count": 3,
-    "+1": 1,
+    "total_count": 4,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
